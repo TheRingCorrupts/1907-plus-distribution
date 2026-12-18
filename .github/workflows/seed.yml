@@ -1,0 +1,87 @@
+name: Seed verified distribution release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seed.yml']
+permissions:
+  contents: write
+concurrency:
+  group: distribution-seed
+  cancel-in-progress: false
+jobs:
+  seed:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: v0.7.2-build-283
+    steps:
+      - name: Mirror the pinned verified release and initialise listing
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh api "repos/$GITHUB_REPOSITORY/contents/source.json" --silent 2>/dev/null; then
+            echo "Distribution listing already exists; refusing to overwrite it."
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/seed" "$RUNNER_TEMP/verify"
+          cd "$RUNNER_TEMP/seed"
+          BASE="https://github.com/TheRingCorrupts/1907-live/releases/download/$TAG"
+          for name in 1907-Live.ipa AppIcon.png SHA256SUMS; do
+            curl --fail --location --retry 4 --output "$name" "$BASE/$name"
+          done
+          cat > pinned.sha256 <<'EOF'
+          2cb1958bcded3e3f284687d767f611ad71ddd3e4d3041d04c93f61fb03cba85b  1907-Live.ipa
+          e276be9b05d604e2f8af57367e0b13fb87058537b735d8dabf6a36538f5d5580  AppIcon.png
+          60e939790f36286cb410eb9c3947e5542e738422bbdeab1b80385ecbdbacee7a  SHA256SUMS
+          EOF
+          sha256sum --check pinned.sha256
+          sha256sum --check SHA256SUMS
+          if ! gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" 1907-Live.ipa AppIcon.png SHA256SUMS --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "1907 Plus 0.7.2 (build 283)" --notes "Verified unsigned SideStore build, unchanged from the original release." --prerelease
+          fi
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '1907-Live.ipa' --pattern 'AppIcon.png' --pattern 'SHA256SUMS' --dir "$RUNNER_TEMP/verify"
+          cp pinned.sha256 "$RUNNER_TEMP/verify/"
+          cd "$RUNNER_TEMP/verify"
+          sha256sum --check pinned.sha256
+          cat > source.json <<'EOF'
+          {
+            "name": "1907 Plus",
+            "identifier": "com.theringcorrupts.live1907.source",
+            "apps": [
+              {
+                "name": "1907 Plus",
+                "bundleIdentifier": "com.theringcorrupts.live1907",
+                "developerName": "1907 Plus",
+                "subtitle": "Independent Como 1907 fan app",
+                "localizedDescription": "Browse delayed football data, fixtures, standings, publisher news feeds and the first-team squad. Not a real-time feed.",
+                "iconURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/AppIcon.png",
+                "tintColor": "0068E8",
+                "version": "0.7.2",
+                "buildVersion": "283",
+                "versionDate": "2026-12-17T19:20:23.844776+00:00",
+                "versionDescription": "# 0.7.2 — Classic refinement\n\n- Restore the TestFlight classic neutral match card with aligned home/time/away, date above, Como emphasized and a compact venue/action footer. Keep live, final, refresh and accessibility states.\n- Restore the original grouped outcome-tinted results with one home–away score; remove duplicate outcome text visually while preserving VoiceOver labels.\n- Restore the segmented league tracker, equal-width metrics and compact home spacing.\n- Option A navigation: solid blue active glyphs and labels, grey inactive outlines, no active background squares or underline accents.\n- Keep existing image-rights gates, article layouts, archive, match-centre and broadcast behavior. Add explicit retry for authorized editorial translations; do not expand publisher translation authorization.\n- SideStore candidate only; require successful unsigned builds and on-device review before any publication or TestFlight submission.",
+                "downloadURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/1907-Live.ipa",
+                "size": 1902028,
+                "versions": [
+                  {
+                    "version": "0.7.2",
+                    "buildVersion": "283",
+                    "date": "2026-12-17T19:20:23.844776+00:00",
+                    "downloadURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/1907-Live.ipa",
+                    "size": 1902028,
+                    "minOSVersion": "17.0",
+                    "localizedDescription": "# 0.7.2 — Classic refinement\n\n- Restore the TestFlight classic neutral match card with aligned home/time/away, date above, Como emphasized and a compact venue/action footer. Keep live, final, refresh and accessibility states.\n- Restore the original grouped outcome-tinted results with one home–away score; remove duplicate outcome text visually while preserving VoiceOver labels.\n- Restore the segmented league tracker, equal-width metrics and compact home spacing.\n- Option A navigation: solid blue active glyphs and labels, grey inactive outlines, no active background squares or underline accents.\n- Keep existing image-rights gates, article layouts, archive, match-centre and broadcast behavior. Add explicit retry for authorized editorial translations; do not expand publisher translation authorization.\n- SideStore candidate only; require successful unsigned builds and on-device review before any publication or TestFlight submission."
+                  }
+                ]
+              }
+            ],
+            "news": [],
+            "iconURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/AppIcon.png"
+          }
+          EOF
+          python3 -m json.tool source.json >/dev/null
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/source.json" -f message="Seed verified SideStore distribution listing" -f content="$(base64 -w0 source.json)"
+          echo "Verified release and SideStore listing published." >> "$GITHUB_STEP_SUMMARY"
