@@ -1,0 +1,2035 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-05",
+  "season": "2026/27",
+  "matches": [
+    {
+      "id": "SA-1",
+      "date": "2026-08-22",
+      "time": "18:30",
+      "competition": "Serie A",
+      "home": "Udinese",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 1,
+      "venue": "",
+      "matchday": 1
+    },
+    {
+      "id": "SA-2",
+      "date": "2026-08-30",
+      "time": "18:30",
+      "competition": "Serie A",
+      "home": "Napoli",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 2,
+      "venue": "",
+      "matchday": 2
+    },
+    {
+      "id": "SA-3",
+      "date": "2026-09-04",
+      "time": "20:45",
+      "competition": "Serie A",
+      "home": "Genoa",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 4,
+      "venue": "",
+      "matchday": 3
+    },
+    {
+      "id": "UCL-1",
+      "date": "2026-09-10",
+      "time": "TBD",
+      "competition": "UEFA Champions League",
+      "home": "Como",
+      "away": "RB Leipzig",
+      "homeScore": 4,
+      "awayScore": 1,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 1
+    },
+    {
+      "id": "SA-4",
+      "date": "2026-09-14",
+      "time": "18:30",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Parma",
+      "homeScore": 2,
+      "awayScore": 1,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 4
+    },
+    {
+      "id": "SA-5",
+      "date": "2026-09-20",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Frosinone",
+      "away": "Como",
+      "homeScore": 2,
+      "awayScore": 0,
+      "venue": "",
+      "matchday": 5
+    },
+    {
+      "id": "SA-6",
+      "date": "2026-10-11",
+      "time": "12:30",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Roma",
+      "homeScore": 0,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 6
+    },
+    {
+      "id": "UCL-2",
+      "date": "2026-10-14",
+      "time": "TBD",
+      "competition": "UEFA Champions League",
+      "home": "Feyenoord",
+      "away": "Como",
+      "homeScore": 3,
+      "awayScore": 2,
+      "venue": "",
+      "matchday": 2
+    },
+    {
+      "id": "SA-7",
+      "date": "2026-10-18",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Fiorentina",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 3,
+      "venue": "",
+      "matchday": 7
+    },
+    {
+      "id": "UCL-3",
+      "date": "2026-10-21",
+      "time": "TBD",
+      "competition": "UEFA Champions League",
+      "home": "Como",
+      "away": "Manchester United",
+      "homeScore": 4,
+      "awayScore": 1,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 3
+    },
+    {
+      "id": "SA-8",
+      "date": "2026-10-24",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Sassuolo",
+      "homeScore": 2,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 8
+    },
+    {
+      "id": "SA-9",
+      "date": "2026-10-27",
+      "time": "20:45",
+      "competition": "Serie A",
+      "home": "Torino",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 3,
+      "venue": "",
+      "matchday": 9
+    },
+    {
+      "id": "SA-10",
+      "date": "2026-11-01",
+      "time": "12:30",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Venezia",
+      "homeScore": 1,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 10
+    },
+    {
+      "id": "UCL-4",
+      "date": "2026-11-04",
+      "time": "TBD",
+      "competition": "UEFA Champions League",
+      "home": "Lens",
+      "away": "Como",
+      "homeScore": 1,
+      "awayScore": 9,
+      "venue": "",
+      "matchday": 4
+    },
+    {
+      "id": "SA-11",
+      "date": "2026-11-08",
+      "time": "18:00",
+      "competition": "Serie A",
+      "home": "Inter",
+      "away": "Como",
+      "homeScore": 2,
+      "awayScore": 0,
+      "venue": "",
+      "matchday": 11
+    },
+    {
+      "id": "SA-12",
+      "date": "2026-11-21",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Cagliari",
+      "homeScore": 2,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 12
+    },
+    {
+      "id": "UCL-5",
+      "date": "2026-11-24",
+      "time": "TBD",
+      "competition": "UEFA Champions League",
+      "home": "Como",
+      "away": "AEK Athens",
+      "homeScore": 1,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 5,
+      "details": {
+        "scorers": [
+          {
+            "minute": 57,
+            "player": "Luis Milla",
+            "team": "Como"
+          }
+        ],
+        "comoXI": [
+          97,
+          27,
+          4,
+          99,
+          3,
+          6,
+          5,
+          7,
+          10,
+          20,
+          9
+        ],
+        "substitutions": [
+          {
+            "minute": 65,
+            "out": 27,
+            "in": 28
+          },
+          {
+            "minute": 80,
+            "out": 99,
+            "in": 2
+          },
+          {
+            "minute": 80,
+            "out": 20,
+            "in": 16
+          },
+          {
+            "minute": 88,
+            "out": 7,
+            "in": 21
+          }
+        ],
+        "attendance": 10618,
+        "sourceURL": "https://comofootball.com/en/como-1907-aek-1-0-match-report-uefa-champions-league/"
+      }
+    },
+    {
+      "id": "SA-13",
+      "date": "2026-11-29",
+      "time": "20:45",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Juventus",
+      "homeScore": 3,
+      "awayScore": 0,
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 13,
+      "details": {
+        "scorers": [
+          {
+            "minute": 45,
+            "addedTime": 1,
+            "player": "Nico Paz",
+            "team": "Como"
+          },
+          {
+            "minute": 63,
+            "player": "Anastasios Douvikas",
+            "team": "Como"
+          },
+          {
+            "minute": 80,
+            "player": "Anastasios Douvikas",
+            "team": "Como"
+          }
+        ],
+        "comoXI": [
+          1,
+          27,
+          4,
+          99,
+          3,
+          6,
+          5,
+          7,
+          10,
+          20,
+          9
+        ],
+        "substitutions": [
+          {
+            "minute": 35,
+            "out": 6,
+            "in": 21
+          },
+          {
+            "minute": 36,
+            "out": 3,
+            "in": 16
+          },
+          {
+            "minute": 70,
+            "out": 99,
+            "in": 2
+          },
+          {
+            "minute": 70,
+            "out": 7,
+            "in": 30
+          },
+          {
+            "minute": 84,
+            "out": 9,
+            "in": 54
+          }
+        ],
+        "attendance": 12275,
+        "sourceURL": "https://www.juventus.com/it/news/articoli/serie-a-como-juventus-il-tabellino",
+        "playerNames": {
+          "54": "Matteo Papaccioli"
+        }
+      }
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "time": "21:00",
+      "competition": "Coppa Italia",
+      "home": "Como",
+      "away": "Cremonese",
+      "homeScore": 0,
+      "awayScore": 2,
+      "venue": "Giuseppe Sinigaglia",
+      "details": {
+        "scorers": [
+          {
+            "minute": 70,
+            "player": "Felipe Jack",
+            "team": "Cremonese"
+          },
+          {
+            "minute": 88,
+            "player": "Berti",
+            "team": "Cremonese"
+          }
+        ],
+        "comoXI": [
+          97,
+          28,
+          13,
+          2,
+          16,
+          21,
+          15,
+          42,
+          30,
+          8,
+          11
+        ],
+        "substitutions": [
+          {
+            "minute": 69,
+            "out": 21,
+            "in": 7
+          },
+          {
+            "minute": 69,
+            "out": 42,
+            "in": 9
+          },
+          {
+            "minute": 69,
+            "out": 8,
+            "in": 10
+          },
+          {
+            "minute": 69,
+            "out": 11,
+            "in": 5
+          },
+          {
+            "minute": 83,
+            "out": 15,
+            "in": 4
+          }
+        ],
+        "attendance": 9251,
+        "sourceURL": "https://www.comofootball.com/en/como-1907-cremonese-0-2-match-report-coppa-italia/"
+      }
+    },
+    {
+      "id": "SA-14",
+      "date": "2026-12-05",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Monza",
+      "away": "Como",
+      "venue": "U-Power Stadium",
+      "matchday": 14
+    },
+    {
+      "id": "UCL-6",
+      "date": "2026-12-09",
+      "time": "18:45",
+      "competition": "UEFA Champions League",
+      "home": "Real Betis",
+      "away": "Como",
+      "venue": "Stadio La Cartuja",
+      "matchday": 6
+    },
+    {
+      "id": "SA-15",
+      "date": "2026-12-12",
+      "time": "20:45",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Bologna",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 15
+    },
+    {
+      "id": "SA-16",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "competition": "Serie A",
+      "home": "Milan",
+      "away": "Como",
+      "venue": "San Siro",
+      "matchday": 16
+    },
+    {
+      "id": "SA-17",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Lecce",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 17
+    },
+    {
+      "id": "SA-18",
+      "date": "2027-01-06",
+      "time": "18:00",
+      "competition": "Serie A",
+      "home": "Atalanta",
+      "away": "Como",
+      "venue": "",
+      "matchday": 18
+    },
+    {
+      "id": "SA-19",
+      "date": "2027-01-10",
+      "time": "12:30",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Lazio",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 19
+    },
+    {
+      "id": "SA-20",
+      "date": "2027-01-17",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Cagliari",
+      "away": "Como",
+      "venue": "",
+      "matchday": 20
+    },
+    {
+      "id": "UCL-7",
+      "date": "2027-01-20",
+      "time": "21:00",
+      "competition": "UEFA Champions League",
+      "home": "Como",
+      "away": "Paris Saint-Germain",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 7
+    },
+    {
+      "id": "SA-21",
+      "date": "2027-01-24",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Napoli",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 21
+    },
+    {
+      "id": "UCL-8",
+      "date": "2027-01-27",
+      "time": "21:00",
+      "competition": "UEFA Champions League",
+      "home": "Barcelona",
+      "away": "Como",
+      "venue": "",
+      "matchday": 8
+    },
+    {
+      "id": "SA-22",
+      "date": "2027-01-31",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Sassuolo",
+      "away": "Como",
+      "venue": "",
+      "matchday": 22
+    },
+    {
+      "id": "SA-23",
+      "date": "2027-02-07",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Monza",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 23
+    },
+    {
+      "id": "SA-24",
+      "date": "2027-02-14",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Bologna",
+      "away": "Como",
+      "venue": "",
+      "matchday": 24
+    },
+    {
+      "id": "SA-25",
+      "date": "2027-02-21",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Torino",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 25
+    },
+    {
+      "id": "SA-26",
+      "date": "2027-02-28",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Milan",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 26
+    },
+    {
+      "id": "SA-27",
+      "date": "2027-03-07",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Lecce",
+      "away": "Como",
+      "venue": "",
+      "matchday": 27
+    },
+    {
+      "id": "SA-28",
+      "date": "2027-03-14",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Udinese",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 28
+    },
+    {
+      "id": "SA-29",
+      "date": "2027-03-21",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Juventus",
+      "away": "Como",
+      "venue": "",
+      "matchday": 29
+    },
+    {
+      "id": "SA-30",
+      "date": "2027-04-04",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Fiorentina",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 30
+    },
+    {
+      "id": "SA-31",
+      "date": "2027-04-11",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Parma",
+      "away": "Como",
+      "venue": "",
+      "matchday": 31
+    },
+    {
+      "id": "SA-32",
+      "date": "2027-04-18",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Frosinone",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 32
+    },
+    {
+      "id": "SA-33",
+      "date": "2027-04-25",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Lazio",
+      "away": "Como",
+      "venue": "",
+      "matchday": 33
+    },
+    {
+      "id": "SA-34",
+      "date": "2027-05-02",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Inter",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 34
+    },
+    {
+      "id": "SA-35",
+      "date": "2027-05-09",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Venezia",
+      "away": "Como",
+      "venue": "",
+      "matchday": 35
+    },
+    {
+      "id": "SA-36",
+      "date": "2027-05-16",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Atalanta",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 36
+    },
+    {
+      "id": "SA-37",
+      "date": "2027-05-23",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Roma",
+      "away": "Como",
+      "venue": "",
+      "matchday": 37
+    },
+    {
+      "id": "SA-38",
+      "date": "2027-05-30",
+      "time": "TBD",
+      "competition": "Serie A",
+      "home": "Como",
+      "away": "Genoa",
+      "venue": "Giuseppe Sinigaglia",
+      "matchday": 38
+    }
+  ],
+  "news": [
+    {
+      "id": "christmas-pack-20261207",
+      "date": "2026-12-07",
+      "category": "Tickets",
+      "title": "Christmas Pack ’26: tickets for Lecce, Lazio and Napoli",
+      "titleIT": "Christmas Pack ’26: biglietti per Lecce, Lazio e Napoli",
+      "url": "https://comofootball.com/en/semm-cumasch-christmas-pack-26/",
+      "urlIT": "https://www.comofootball.com/semm-cumasch-christmas-pack-26/",
+      "publisher": "Como 1907",
+      "summary": "The three-match pack covers Lecce (3 January), Lazio (10 January) and Napoli (24 January, date and time provisional). Priority sales close on 12 December at 12:00 CET; general sales open on 15 December at 15:00 CET, subject to availability. See the official announcement for eligibility and payment rules.",
+      "summaryIT": "Il mini abbonamento comprende Lecce (3 gennaio), Lazio (10 gennaio) e Napoli (24 gennaio, data e orario da confermare). La prelazione termina il 12 dicembre alle 12:00; la vendita libera apre il 15 dicembre alle 15:00, salvo disponibilità. Consultare il comunicato ufficiale per requisiti e modalità di pagamento.",
+      "credit": "1907 Plus"
+    },
+    {
+      "id": "official-women-statement-20261207",
+      "date": "2026-12-07",
+      "category": "Women",
+      "title": "Women's team: official club statement",
+      "titleIT": "Femminile: comunicato ufficiale del club",
+      "url": "https://comofootball.com/comunicato-ufficiale-del-club-3/",
+      "urlIT": "https://comofootball.com/comunicato-ufficiale-del-club-3/",
+      "publisher": "Como 1907",
+      "credit": "1907 Plus"
+    },
+    {
+      "id": "women-moncalieri-20261205",
+      "date": "2026-12-05",
+      "category": "Women",
+      "title": "Women: free admission to Moncalieri friendly on 5 December",
+      "titleIT": "Femminile: ingresso libero per l'amichevole con il Moncalieri del 5 dicembre",
+      "url": "https://comofootball.com/en/como-1907-women-will-face-moncalieri-women-in-a-friendly-match/",
+      "urlIT": "https://www.comofootball.com/il-como-1907-femminile-affrontera-in-amichevole-il-moncalieri-women/",
+      "publisher": "Como 1907",
+      "summary": "Event date: 5 December, noon, SNEF Lambrone in Erba. The club announced free admission.",
+      "summaryIT": "Data dell'evento: 5 dicembre, ore 12, SNEF Lambrone a Erba. Il club ha annunciato l'ingresso libero.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "varela-denial-20261204",
+      "date": "2026-12-04",
+      "category": "Transfers",
+      "title": "Calcio Como reports Varela is not a January target",
+      "titleIT": "Calcio Como: Varela non sarebbe un obiettivo di gennaio",
+      "url": "https://www.calciocomo.it/il-como-sfida-bomber-varela-che-non-e-un-obiettivo-per-gennaio/",
+      "urlIT": "https://www.calciocomo.it/il-como-sfida-bomber-varela-che-non-e-un-obiettivo-per-gennaio/",
+      "publisher": "Calcio Como",
+      "summary": "The local outlet reports that Monza striker Gustavo Varela is not a January target, contrary to earlier speculation. This is reporting, not a club announcement.",
+      "summaryIT": "La testata locale riferisce che Gustavo Varela del Monza non sarebbe un obiettivo di gennaio, a differenza di precedenti indiscrezioni. Non è un comunicato ufficiale.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "fabregas-hof-2026",
+      "category": "Club",
+      "title": "Fàbregas enters Premier League Hall of Fame",
+      "titleIT": "Fàbregas nella Hall of Fame della Premier League",
+      "date": "2026-12-04",
+      "url": "https://comofootball.com/en/cesc-fabregas-joins-the-premier-league-hall-of-fame/",
+      "urlIT": "https://comofootball.com/cesc-fabregas-entra-nella-premier-league-hall-of-fame/",
+      "publisher": "Como 1907",
+      "summary": "The club confirmed its head coach's inclusion in the Premier League's 2026 Hall of Fame class.",
+      "summaryIT": "Il club ha confermato l'ingresso del suo allenatore nella Hall of Fame 2026 della Premier League.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "monza-press-20261204",
+      "category": "Matchday",
+      "title": "Fàbregas previews the Monza derby",
+      "titleIT": "Fàbregas presenta il derby contro il Monza",
+      "date": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=-Pwqth9xiH0",
+      "urlIT": "https://www.youtube.com/watch?v=-Pwqth9xiH0",
+      "publisher": "Lariosport",
+      "summary": "Watch the coach's pre-match press conference, covering the derby, the cup defeat and his Hall of Fame recognition.",
+      "summaryIT": "La conferenza stampa della vigilia: il derby, l'eliminazione in Coppa Italia e il riconoscimento della Hall of Fame.",
+      "credit": "1907 Live",
+      "opponent": "Monza"
+    },
+    {
+      "id": "monza-squad-20261204",
+      "category": "Matchday",
+      "title": "Squad update: Diao and Addai return",
+      "titleIT": "Convocati: tornano Diao e Addai",
+      "date": "2026-12-04",
+      "url": "https://www.fantacalcio.it/news/calcio-italia/04_12_2026/como-i-convocati-per-il-monza-doppio-rientro-per-fabregas-501588",
+      "urlIT": "https://www.fantacalcio.it/news/calcio-italia/04_12_2026/como-i-convocati-per-il-monza-doppio-rientro-per-fabregas-501588",
+      "publisher": "Fantacalcio",
+      "summary": "The squad for Monza includes returning players; Luis Milla remains unavailable.",
+      "summaryIT": "Tra i convocati per Monza figurano i giocatori rientrati; Luis Milla resta indisponibile.",
+      "credit": "1907 Live",
+      "opponent": "Monza"
+    },
+    {
+      "id": "london-striker-report-20261203",
+      "date": "2026-12-03",
+      "category": "Transfers",
+      "title": "Local report discusses another attacking option in England",
+      "titleIT": "Indiscrezioni: un altro profilo offensivo in Inghilterra",
+      "url": "https://www.calciocomo.it/londra-como-corsia-preferenziale-anche-per-rinforzare-lattacco-di-cesc/",
+      "urlIT": "https://www.calciocomo.it/londra-como-corsia-preferenziale-anche-per-rinforzare-lattacco-di-cesc/",
+      "publisher": "Calcio Como",
+      "summary": "The outlet reports another potential forward option in England alongside previously reported names. No agreement has been announced.",
+      "summaryIT": "La testata riferisce di un altro possibile profilo offensivo in Inghilterra, oltre ai nomi già circolati. Nessun accordo annunciato.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "primavera-cup-milan-20261203",
+      "date": "2026-12-03",
+      "category": "Academy",
+      "title": "Primavera advance past Milan on penalties",
+      "titleIT": "Primavera agli ottavi dopo i rigori contro il Milan",
+      "url": "https://www.comofootball.com/en/coppa-italia-primavera-milan-como-1907-4-5-dcr-match-report/",
+      "urlIT": "https://www.comofootball.com/en/coppa-italia-primavera-milan-como-1907-4-5-dcr-match-report/",
+      "publisher": "Como 1907",
+      "summary": "The youth side qualified for the last 16 of the cup after winning the shootout 5–4.",
+      "summaryIT": "La Primavera si è qualificata agli ottavi di Coppa Italia vincendo 5–4 ai rigori.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "ludi-kean-market-20261202",
+      "date": "2026-12-02",
+      "category": "Transfers",
+      "title": "Ludi discusses January plans and Kean's recovery",
+      "titleIT": "Ludi sul mercato di gennaio e sul recupero di Kean",
+      "url": "https://www.tuttocalciocomo.it/mercato/como-ludi-punto-mercato-kean-decideremo-3-4-settimane-6295",
+      "urlIT": "https://www.tuttocalciocomo.it/mercato/como-ludi-punto-mercato-kean-decideremo-3-4-settimane-6295",
+      "publisher": "Tutto Calcio Como",
+      "summary": "The sporting director said the club would assess Kean's recovery before deciding whether to recruit another striker. No signing was announced.",
+      "summaryIT": "Il direttore sportivo ha spiegato che il club valuterà il recupero di Kean prima di decidere se acquistare un altro attaccante. Nessun acquisto annunciato.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "striker-shortlist-tmw-20261202",
+      "date": "2026-12-02",
+      "category": "Transfers",
+      "title": "Reports link Como with Emegha, Zirkzee and Camello",
+      "titleIT": "Indiscrezioni: Emegha, Zirkzee e Camello accostati al Como",
+      "url": "https://www.tuttomercatoweb.com/serie-a/como-caccia-attaccante-spunta-emegha-zirkzee-camello-2299661",
+      "urlIT": "https://www.tuttomercatoweb.com/serie-a/como-caccia-attaccante-spunta-emegha-zirkzee-camello-2299661",
+      "publisher": "TUTTOmercatoWEB",
+      "summary": "The outlet reports three possible January attacking targets following Kean's injury. These are reported names, not confirmed negotiations.",
+      "summaryIT": "La testata segnala tre possibili obiettivi per l'attacco di gennaio dopo l'infortunio di Kean. Si tratta di indiscrezioni, non di trattative confermate.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "primavera-falsini-20261202",
+      "date": "2026-12-02",
+      "category": "Academy",
+      "title": "Falsini discusses Primavera development",
+      "titleIT": "Falsini parla della crescita della Primavera",
+      "url": "https://www.calciocomo.it/falsini-il-como-ha-dimostrato-carattere-contro-il-milan-vogliamo-continuare-a-crescere/",
+      "urlIT": "https://www.calciocomo.it/falsini-il-como-ha-dimostrato-carattere-contro-il-milan-vogliamo-continuare-a-crescere/",
+      "publisher": "Calcio Como",
+      "summary": "The youth coach discussed the team's progress ahead of the Milan cup tie.",
+      "summaryIT": "Il tecnico ha parlato della crescita della squadra prima della sfida di coppa con il Milan.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "cup-report",
+      "category": "Matchday",
+      "title": "Coppa Italia: Como eliminated by Cremonese",
+      "titleIT": "Coppa Italia: il Como eliminato dalla Cremonese",
+      "date": "2026-12-02",
+      "url": "https://comofootball.com/en/como-1907-cremonese-0-2-match-report-coppa-italia/",
+      "urlIT": "https://www.comofootball.com/como-1907-cremonese-0-2-match-report-coppa-italia/",
+      "summary": "Como were eliminated from the Coppa Italia after a 2–0 home defeat to Cremonese in the round of 16 on 2 December.",
+      "summaryIT": "Il Como è stato eliminato dalla Coppa Italia dopo la sconfitta interna per 0–2 contro la Cremonese negli ottavi di finale del 2 dicembre.",
+      "opponent": "Cremonese",
+      "publisher": "Como 1907",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "cup-preview",
+      "category": "Tickets",
+      "title": "Como–Cremonese: cup match information",
+      "titleIT": "Como–Cremonese: informazioni sulla partita",
+      "date": "2026-12-02",
+      "url": "https://comofootball.com/en/como-1907-vs-cremonese-coppa-italia-frecciarossa-round-of-16-ticket-sales-information/",
+      "urlIT": "https://comofootball.com/en/como-1907-vs-cremonese-coppa-italia-frecciarossa-round-of-16-ticket-sales-information/",
+      "summary": "Como hosted Cremonese at the Sinigaglia on 2 December in the Coppa Italia round of 16. The match was scheduled for 21:00 CET.",
+      "summaryIT": "Il Como ha ospitato la Cremonese al Sinigaglia il 2 dicembre per gli ottavi di Coppa Italia. Il calcio d’inizio era previsto alle 21:00.",
+      "opponent": "Cremonese",
+      "publisher": "Como 1907",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "monza-away-ticket-restrictions-20261201",
+      "date": "2026-12-01",
+      "category": "Tickets",
+      "title": "Monza away tickets: sale restrictions for Como residents",
+      "titleIT": "Monza–Como: divieto di vendita ai residenti in provincia di Como",
+      "url": "https://www.comofootball.com/en/monza-como-1907-info-tickets/",
+      "urlIT": "https://www.comofootball.com/monza-como-1907-info-biglietti/",
+      "publisher": "Como 1907",
+      "summary": "The club announced restrictions for the 5 December derby: residents of Como province cannot purchase tickets in any sector. Away-sector purchases closed at 19:00 on 4 December. See the official notice for eligibility rules.",
+      "summaryIT": "Il club ha comunicato le restrizioni per il derby del 5 dicembre: divieto di acquisto in tutti i settori per i residenti in provincia di Como. La vendita del settore ospiti è terminata alle 19 del 4 dicembre. Consultare il comunicato per i requisiti.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "ludi-esposito-camello-20261201",
+      "date": "2026-12-01",
+      "category": "Transfers",
+      "title": "Ludi responds to Esposito and Camello speculation",
+      "titleIT": "Ludi risponde alle voci su Esposito e Camello",
+      "url": "https://www.tuttomercatoweb.com/serie-a/como-sostituira-kean-gennaio-ds-ludi-camello-seba-esposito-ottimi-giocatori-2299323",
+      "urlIT": "https://www.tuttomercatoweb.com/serie-a/como-sostituira-kean-gennaio-ds-ludi-camello-seba-esposito-ottimi-giocatori-2299323",
+      "publisher": "TUTTOmercatoWEB",
+      "summary": "Ludi praised both forwards but said a decision depends on Kean's condition and the team's needs. Neither move was confirmed.",
+      "summaryIT": "Ludi ha apprezzato entrambi gli attaccanti, precisando che la decisione dipende dalle condizioni di Kean e dalle esigenze della squadra. Nessun trasferimento confermato.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "sinigaglia-concession-20261130",
+      "category": "Club",
+      "title": "Sinigaglia: proposed 80-year concession",
+      "titleIT": "Sinigaglia: ipotesi di concessione per 80 anni",
+      "date": "2026-11-30",
+      "url": "https://www.espansionetv.it/2026/11/30/stadio-sinigaglia-nuovi-dettagli-sul-progetto-nel-piano-del-como-prevista-una-concessione-di-80-anni/",
+      "urlIT": "https://www.espansionetv.it/2026/11/30/stadio-sinigaglia-nuovi-dettagli-sul-progetto-nel-piano-del-como-prevista-una-concessione-di-80-anni/",
+      "publisher": "Espansione TV",
+      "summary": "Local reporting describes an 80-year concession in the proposed stadium plan. These are reported proposal details, not a final approval.",
+      "summaryIT": "Secondo la stampa locale il piano dello stadio prevede una concessione di 80 anni. Si tratta di dettagli riferiti della proposta, non di un'approvazione definitiva.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "primavera-parma-20261128",
+      "date": "2026-11-28",
+      "category": "Academy",
+      "title": "Primavera earn a draw at Parma",
+      "titleIT": "Primavera, pareggio a Parma",
+      "url": "https://www.comofootball.com/en/primavera-1-parma-como-1907-2-2-match-report/",
+      "urlIT": "https://www.comofootball.com/primavera-1-parma-como-1907-2-2-match-report/",
+      "publisher": "Como 1907",
+      "summary": "Como drew 2–2, with a late equaliser from Broggian.",
+      "summaryIT": "Il Como ha pareggiato 2–2 grazie al gol nel finale di Broggian.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "sinigaglia-revision-20261127",
+      "category": "Club",
+      "title": "Revised Sinigaglia proposal removes hotel",
+      "titleIT": "Nuovo progetto Sinigaglia: eliminato l'hotel",
+      "date": "2026-11-27",
+      "url": "https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/",
+      "urlIT": "https://www.espansionetv.it/2026/11/27/stadio-sinigaglia-ecco-il-nuovo-progetto-meno-spazi-commerciali-via-lhotel-e-investimento-ridotto-del-40/",
+      "publisher": "Espansione TV",
+      "summary": "The reported revision reduces commercial space and removes the hotel, with projected investment more than 40% lower.",
+      "summaryIT": "La revisione riportata riduce gli spazi commerciali ed elimina l'hotel, con un investimento previsto inferiore di oltre il 40%.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "women-parma-tickets-20261126",
+      "date": "2026-11-26",
+      "category": "Tickets",
+      "title": "Como 1907 Women–Parma ticket information",
+      "titleIT": "Como 1907 Femminile–Parma: informazioni sui biglietti",
+      "url": "https://www.comofootball.com/en/como-1907-femminile-vs-parma-ticket-info-sales/",
+      "urlIT": "https://comofootball.com/como-1907-femminile-parma-info-e-modalita-di-vendita/",
+      "publisher": "Como 1907",
+      "summary": "Sale start: 26 November at 15:00. Match: 13 December at 15:00 in Erba. Check the official shop for current availability.",
+      "summaryIT": "Apertura vendite: 26 novembre alle 15. Partita: 13 dicembre alle 15 a Erba. Verificare la disponibilità sul sito ufficiale.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "bologna-ticket",
+      "category": "Tickets",
+      "title": "Bologna home match: ticket information",
+      "titleIT": "Como–Bologna: informazioni sui biglietti",
+      "date": "2026-11-19",
+      "url": "https://comofootball.com/en/como-1907-vs-bologna-ticket-sales-information/",
+      "urlIT": "https://comofootball.com/en/como-1907-vs-bologna-ticket-sales-information/",
+      "summary": "General sale for the home sectors began on 19 November at 15:00 CET. Como host Bologna at the Sinigaglia on 12 December at 20:45 CET. The club's announcement also lists territorial restrictions and accessible ticketing information.",
+      "summaryIT": "La vendita libera dei settori di casa è iniziata il 19 novembre alle 15:00. Como–Bologna è in programma al Sinigaglia il 12 dicembre alle 20:45. Il comunicato del club indica anche le restrizioni territoriali e le modalità di acquisto per i tifosi con disabilità.",
+      "opponent": "Bologna",
+      "publisher": "Como 1907",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "betis-away-tickets-20261118",
+      "date": "2026-11-18",
+      "category": "Tickets",
+      "title": "Real Betis away ticket sales procedure",
+      "titleIT": "Real Betis–Como: modalità vendita settore ospiti",
+      "url": "https://comofootball.com/en/real-betis-vs-como-1907-ucl-league-phase-away-sector-ticket-info-sales-procedure/",
+      "urlIT": "https://comofootball.com/en/real-betis-vs-como-1907-ucl-league-phase-away-sector-ticket-info-sales-procedure/",
+      "publisher": "Como 1907",
+      "summary": "Initial sales phase began 18 November for the match on 9 December. The official announcement lists prices, identification and entry rules; availability is not guaranteed.",
+      "summaryIT": "La prima fase di vendita è iniziata il 18 novembre per la partita del 9 dicembre. Il comunicato indica prezzi e regole d'accesso; disponibilità non garantita.",
+      "credit": "1907 Live"
+    },
+    {
+      "id": "camello-denial-20261116",
+      "date": "2026-11-16",
+      "category": "Transfers",
+      "title": "Calcio Como disputes Camello transfer links",
+      "titleIT": "Calcio Como: smentite sulle voci riguardanti Camello",
+      "url": "https://www.calciocomo.it/camello-filtrano-smentite-il-como-guarda-altrove/",
+      "urlIT": "https://www.calciocomo.it/camello-filtrano-smentite-il-como-guarda-altrove/",
+      "publisher": "Calcio Como",
+      "summary": "The outlet reported in November that Camello was unlikely to be the January addition. Later reports have again linked him with Como; the situation is unconfirmed.",
+      "summaryIT": "A novembre la testata riferiva che Camello difficilmente sarebbe stato il rinforzo di gennaio. Indiscrezioni successive lo hanno nuovamente accostato al Como; la situazione non è confermata.",
+      "credit": "1907 Live"
+    }
+  ],
+  "standing": {
+    "position": 5,
+    "played": 13,
+    "points": 29,
+    "won": 9,
+    "drawn": 2,
+    "lost": 2
+  },
+  "sources": {
+    "fixtures": "https://en.legaseriea.it/team/como/schedule",
+    "standings": "https://en.legaseriea.it/serie-a/standings?lang=en",
+    "news": "https://comofootball.com/en/latest-news/",
+    "squad": "https://comofootball.com/en/players/",
+    "championsLeague": "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-by-team/",
+    "championsTable": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-uefa-champions-league-all-the-league-phase-fix/"
+  },
+  "players": [
+    {
+      "number": 1,
+      "name": "Jean Butez",
+      "position": "Goalkeepers",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165860126_1790165758952-butez.jpg",
+      "profile": {
+        "nationality": "France",
+        "sourceURL": "https://comofootball.com/en/player/jean-butez/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 22,
+      "name": "Mauro Vigorito",
+      "position": "Goalkeepers",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165462713_1790165381138-vigorito.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/mauro-vigorito/",
+        "sourceAge": "1 month"
+      }
+    },
+    {
+      "number": 97,
+      "name": "Robert Sánchez",
+      "position": "Goalkeepers",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790250540733_1790250429443-sanchez.jpg",
+      "profile": {
+        "nationality": "Spain",
+        "sourceURL": "https://comofootball.com/en/player/robert-sanchez/"
+      }
+    },
+    {
+      "number": 53,
+      "name": "Willy Kambwala",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790164138148_1790163953917-kambwala.jpg",
+      "profile": {
+        "nationality": "France / DR Congo",
+        "sourceURL": "https://comofootball.com/en/player/willy-kambwala/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 99,
+      "name": "Trevoh Chalobah",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790164265802_1790164176194-chalobah.jpg",
+      "profile": {
+        "nationality": "England",
+        "sourceURL": "https://comofootball.com/en/player/trevoh-chalobah/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 27,
+      "name": "Yan Couto",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790241780805_1790166461773-couto.jpg",
+      "profile": {
+        "nationality": "Brazil",
+        "sourceURL": "https://comofootball.com/en/player/yan-couto/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 16,
+      "name": "Kaiki Bruno",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165821006_1790165696916-kaiki.jpg",
+      "profile": {
+        "nationality": "Brazil",
+        "sourceURL": "https://comofootball.com/en/player/kaiki-bruno/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 4,
+      "name": "Jacobo Ramón",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166179960_1790166056247-ramon.jpg",
+      "profile": {
+        "nationality": "Spain",
+        "sourceURL": "https://comofootball.com/en/player/jacobo-ramon/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 3,
+      "name": "Álex Valle",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790242017982_1790241750008-valle.jpg",
+      "profile": {
+        "nationality": "Spain",
+        "sourceURL": "https://comofootball.com/en/player/alex-valle/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 28,
+      "name": "Ivan Smolčić",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166200904_1790166082390-smolcic.jpg",
+      "profile": {
+        "nationality": "Croatia",
+        "sourceURL": "https://comofootball.com/en/player/ivan-smolcic/",
+        "sourceAge": "1 month"
+      }
+    },
+    {
+      "number": 2,
+      "name": "Marc Oliver Kempf",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165615380_1790165524987-kempf.jpg",
+      "profile": {
+        "nationality": "Germany",
+        "sourceURL": "https://comofootball.com/en/player/marc-oliver-kempf/",
+        "sourceAge": "3 months"
+      }
+    },
+    {
+      "number": 18,
+      "name": "Edoardo Goldaniga",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166220193_1790166151359-goldaniga.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/edoardo-goldaniga/",
+        "sourceAge": "3 weeks"
+      }
+    },
+    {
+      "number": 13,
+      "name": "Alberto Dossena",
+      "position": "Defenders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166333279_1790166237570-dossena.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/alberto-dossena/",
+        "sourceAge": "1 month"
+      }
+    },
+    {
+      "number": 21,
+      "name": "Samuele Ricci",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790242588820_1790242200083-ricci.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/samuele-ricci/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 30,
+      "name": "Mattia Liberali",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165580361_1790165433551-liberali.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/mattia-liberali/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 6,
+      "name": "Luis Milla",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165698466_1790165553945-milla.jpg",
+      "profile": {
+        "nationality": "Spain",
+        "sourceURL": "https://comofootball.com/en/player/luis-milla/",
+        "sourceAge": "1 day"
+      }
+    },
+    {
+      "number": 20,
+      "name": "Martin Baturina",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165597780_1790165482141-baturina.jpg",
+      "profile": {
+        "nationality": "Croatia",
+        "sourceURL": "https://comofootball.com/en/player/martin-baturina/",
+        "sourceAge": "3 weeks"
+      }
+    },
+    {
+      "number": 7,
+      "name": "Lucas Da Cunha",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165716901_1790165594520-da_cunha.jpg",
+      "profile": {
+        "nationality": "France",
+        "sourceURL": "https://comofootball.com/en/player/lucas-da-cunha/",
+        "sourceAge": "1 week"
+      }
+    },
+    {
+      "number": 10,
+      "name": "Nicolás Paz",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790164397057_1790164331018-paz.jpg",
+      "profile": {
+        "nationality": "Argentina",
+        "sourceURL": "https://comofootball.com/en/player/nico-paz/",
+        "sourceAge": "1 day"
+      }
+    },
+    {
+      "number": 8,
+      "name": "Maxence Caqueret",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165357377_1790165273165-caqueret.jpg",
+      "profile": {
+        "nationality": "France",
+        "sourceURL": "https://comofootball.com/en/player/maxence-caqueret/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 5,
+      "name": "Máximo Perrone",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165339798_1790164360506-perrone.jpg",
+      "profile": {
+        "nationality": "Argentina",
+        "sourceURL": "https://comofootball.com/en/player/maximo-perrone/",
+        "sourceAge": "2 weeks"
+      }
+    },
+    {
+      "number": 15,
+      "name": "Adrian Lahdo",
+      "position": "Midfielders",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166350148_1790166270560-lahdo.jpg",
+      "profile": {
+        "nationality": "Sweden",
+        "sourceURL": "https://comofootball.com/en/player/adrian-lahdo/",
+        "sourceAge": "1 week"
+      }
+    },
+    {
+      "number": 90,
+      "name": "Moise Kean",
+      "position": "Forwards",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790250557858_1790250456581-kean.jpg",
+      "profile": {
+        "nationality": "Italy",
+        "sourceURL": "https://comofootball.com/en/player/moise-kean/"
+      }
+    },
+    {
+      "number": 42,
+      "name": "Jayden Addai",
+      "position": "Forwards",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166060150_1790166030753-addai.jpg",
+      "profile": {
+        "nationality": "Netherlands",
+        "sourceURL": "https://comofootball.com/en/player/jayden-addai/",
+        "sourceAge": "1 month"
+      }
+    },
+    {
+      "number": 17,
+      "name": "Jesús Rodríguez",
+      "position": "Forwards",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790165840698_1790165731371-rodriguez.jpg",
+      "profile": {
+        "nationality": "Spain",
+        "sourceURL": "https://comofootball.com/en/player/jesus-rodriguez/",
+        "sourceAge": "today"
+      }
+    },
+    {
+      "number": 11,
+      "name": "Assane Diao",
+      "position": "Forwards",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790166300721_1790166181267-diao.jpg",
+      "profile": {
+        "nationality": "Senegal",
+        "sourceURL": "https://comofootball.com/en/player/assane-diao/",
+        "sourceAge": "3 weeks"
+      }
+    },
+    {
+      "number": 9,
+      "name": "Anastasios Douvikas",
+      "position": "Forwards",
+      "photoURL": "https://d251ktlxwvtnkw.cloudfront.net/player-cards-storage/players/1790164377260_1790164291298-douvikas.jpg",
+      "profile": {
+        "nationality": "Greece",
+        "sourceURL": "https://comofootball.com/en/player/tasos-douvikas/",
+        "sourceAge": "3 weeks"
+      }
+    }
+  ],
+  "teamCrests": {
+    "Como": "https://media.api-sports.io/football/teams/895.png",
+    "Cremonese": "https://media.api-sports.io/football/teams/520.png",
+    "Monza": "https://media.api-sports.io/football/teams/1579.png",
+    "Real Betis": "https://media.api-sports.io/football/teams/543.png",
+    "Bologna": "https://media.api-sports.io/football/teams/500.png",
+    "Milan": "https://media.api-sports.io/football/teams/489.png",
+    "Lazio": "https://media.api-sports.io/football/teams/487.png",
+    "Roma": "https://media.api-sports.io/football/teams/497.png",
+    "Inter": "https://media.api-sports.io/football/teams/505.png",
+    "Frosinone": "https://media.api-sports.io/football/teams/512.png",
+    "Juventus": "https://media.api-sports.io/football/teams/496.png",
+    "Napoli": "https://media.api-sports.io/football/teams/492.png",
+    "Atalanta": "https://media.api-sports.io/football/teams/499.png",
+    "Genoa": "https://media.api-sports.io/football/teams/495.png",
+    "Cagliari": "https://media.api-sports.io/football/teams/490.png",
+    "Torino": "https://media.api-sports.io/football/teams/503.png",
+    "Lecce": "https://media.api-sports.io/football/teams/867.png",
+    "Fiorentina": "https://media.api-sports.io/football/teams/502.png",
+    "Udinese": "https://media.api-sports.io/football/teams/494.png",
+    "Sassuolo": "https://media.api-sports.io/football/teams/488.png",
+    "Parma": "https://media.api-sports.io/football/teams/523.png",
+    "Venezia": "https://media.api-sports.io/football/teams/517.png",
+    "RB Leipzig": "https://media.api-sports.io/football/teams/173.png",
+    "Feyenoord": "https://media.api-sports.io/football/teams/209.png",
+    "Manchester United": "https://media.api-sports.io/football/teams/33.png",
+    "Lens": "https://media.api-sports.io/football/teams/116.png",
+    "AEK Athens": "https://media.api-sports.io/football/teams/575.png",
+    "Paris Saint-Germain": "https://media.api-sports.io/football/teams/85.png",
+    "Barcelona": "https://media.api-sports.io/football/teams/529.png",
+    "Real Madrid": "https://media.api-sports.io/football/teams/541.png",
+    "Liverpool": "https://media.api-sports.io/football/teams/40.png",
+    "Arsenal": "https://media.api-sports.io/football/teams/42.png",
+    "Manchester City": "https://media.api-sports.io/football/teams/50.png",
+    "Sporting CP": "https://media.api-sports.io/football/teams/228.png",
+    "Borussia Dortmund": "https://media.api-sports.io/football/teams/165.png",
+    "Aston Villa": "https://media.api-sports.io/football/teams/66.png",
+    "Club Brugge": "https://media.api-sports.io/football/teams/569.png",
+    "Galatasaray": "https://media.api-sports.io/football/teams/645.png",
+    "Bayern Munich": "https://media.api-sports.io/football/teams/157.png",
+    "Fenerbahçe": "https://media.api-sports.io/football/teams/611.png",
+    "Stuttgart": "https://media.api-sports.io/football/teams/172.png",
+    "Atlético Madrid": "https://media.api-sports.io/football/teams/530.png",
+    "Bodø/Glimt": "https://media.api-sports.io/football/teams/327.png",
+    "Porto": "https://media.api-sports.io/football/teams/212.png",
+    "Villarreal": "https://media.api-sports.io/football/teams/533.png",
+    "Shakhtar Donetsk": "https://media.api-sports.io/football/teams/550.png",
+    "Lille": "https://media.api-sports.io/football/teams/79.png",
+    "PSV Eindhoven": "https://media.api-sports.io/football/teams/197.png"
+  },
+  "competitionLogos": {
+    "Serie A": "https://media.api-sports.io/football/leagues/135.png",
+    "UEFA Champions League": "https://media.api-sports.io/football/leagues/2.png",
+    "Coppa Italia": "https://media.api-sports.io/football/leagues/137.png"
+  },
+  "imageSource": "https://www.api-football.com/documentation-v3",
+  "revision": 14,
+  "leagueTable": [
+    {
+      "position": 1,
+      "team": "Lazio",
+      "points": 35,
+      "played": 13,
+      "won": 11,
+      "drawn": 2,
+      "lost": 0,
+      "goalDifference": 20
+    },
+    {
+      "position": 2,
+      "team": "Roma",
+      "points": 33,
+      "played": 14,
+      "won": 10,
+      "drawn": 3,
+      "lost": 1,
+      "goalDifference": 28
+    },
+    {
+      "position": 3,
+      "team": "Inter",
+      "points": 32,
+      "played": 13,
+      "won": 10,
+      "drawn": 2,
+      "lost": 1,
+      "goalDifference": 19
+    },
+    {
+      "position": 4,
+      "team": "Milan",
+      "points": 30,
+      "played": 13,
+      "won": 9,
+      "drawn": 3,
+      "lost": 1,
+      "goalDifference": 15
+    },
+    {
+      "position": 5,
+      "team": "Como",
+      "points": 29,
+      "played": 13,
+      "won": 9,
+      "drawn": 2,
+      "lost": 2,
+      "goalDifference": 13
+    },
+    {
+      "position": 6,
+      "team": "Frosinone",
+      "points": 23,
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "goalDifference": 8
+    },
+    {
+      "position": 7,
+      "team": "Bologna",
+      "points": 22,
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "goalDifference": 3
+    },
+    {
+      "position": 8,
+      "team": "Juventus",
+      "points": 21,
+      "played": 13,
+      "won": 6,
+      "drawn": 3,
+      "lost": 4,
+      "goalDifference": 4
+    },
+    {
+      "position": 9,
+      "team": "Napoli",
+      "points": 19,
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "goalDifference": 5
+    },
+    {
+      "position": 10,
+      "team": "Atalanta",
+      "points": 18,
+      "played": 13,
+      "won": 5,
+      "drawn": 3,
+      "lost": 5,
+      "goalDifference": -2
+    },
+    {
+      "position": 11,
+      "team": "Genoa",
+      "points": 16,
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "goalDifference": -7
+    },
+    {
+      "position": 12,
+      "team": "Cagliari",
+      "points": 16,
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "goalDifference": -8
+    },
+    {
+      "position": 13,
+      "team": "Torino",
+      "points": 14,
+      "played": 13,
+      "won": 4,
+      "drawn": 2,
+      "lost": 7,
+      "goalDifference": -4
+    },
+    {
+      "position": 14,
+      "team": "Monza",
+      "points": 10,
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "goalDifference": -9
+    },
+    {
+      "position": 15,
+      "team": "Lecce",
+      "points": 10,
+      "played": 13,
+      "won": 3,
+      "drawn": 1,
+      "lost": 9,
+      "goalDifference": -14
+    },
+    {
+      "position": 16,
+      "team": "Fiorentina",
+      "points": 9,
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "goalDifference": -12
+    },
+    {
+      "position": 17,
+      "team": "Udinese",
+      "points": 9,
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "goalDifference": -12
+    },
+    {
+      "position": 18,
+      "team": "Sassuolo",
+      "points": 9,
+      "played": 13,
+      "won": 2,
+      "drawn": 3,
+      "lost": 8,
+      "goalDifference": -15
+    },
+    {
+      "position": 19,
+      "team": "Parma",
+      "points": 8,
+      "played": 13,
+      "won": 2,
+      "drawn": 2,
+      "lost": 9,
+      "goalDifference": -15
+    },
+    {
+      "position": 20,
+      "team": "Venezia",
+      "points": 7,
+      "played": 13,
+      "won": 2,
+      "drawn": 1,
+      "lost": 10,
+      "goalDifference": -17
+    }
+  ],
+  "championsTable": [
+    {
+      "team": "Real Madrid",
+      "points": 15,
+      "played": 5,
+      "won": 5,
+      "drawn": 0,
+      "lost": 0,
+      "goalDifference": 10,
+      "gf": 18,
+      "awayGoals": 7,
+      "awayWins": 2,
+      "position": 1
+    },
+    {
+      "team": "Paris Saint-Germain",
+      "points": 13,
+      "played": 5,
+      "won": 4,
+      "drawn": 1,
+      "lost": 0,
+      "goalDifference": 15,
+      "gf": 22,
+      "awayGoals": 10,
+      "awayWins": 2,
+      "position": 2
+    },
+    {
+      "team": "Como",
+      "points": 12,
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "goalDifference": 14,
+      "gf": 20,
+      "awayGoals": 11,
+      "awayWins": 1,
+      "position": 3
+    },
+    {
+      "team": "Barcelona",
+      "points": 12,
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "goalDifference": 11,
+      "gf": 18,
+      "awayGoals": 10,
+      "awayWins": 2,
+      "position": 4
+    },
+    {
+      "team": "Liverpool",
+      "points": 12,
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "goalDifference": 7,
+      "gf": 17,
+      "awayGoals": 11,
+      "awayWins": 2,
+      "position": 5
+    },
+    {
+      "team": "Real Betis",
+      "points": 12,
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "goalDifference": 4,
+      "gf": 10,
+      "awayGoals": 6,
+      "awayWins": 2,
+      "position": 6
+    },
+    {
+      "team": "Arsenal",
+      "points": 11,
+      "played": 5,
+      "won": 3,
+      "drawn": 2,
+      "lost": 0,
+      "goalDifference": 5,
+      "gf": 9,
+      "awayGoals": 5,
+      "awayWins": 2,
+      "position": 7
+    },
+    {
+      "team": "Manchester City",
+      "points": 10,
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "goalDifference": 5,
+      "gf": 14,
+      "awayGoals": 5,
+      "awayWins": 2,
+      "position": 8
+    },
+    {
+      "team": "Sporting CP",
+      "points": 10,
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "goalDifference": 4,
+      "gf": 10,
+      "awayGoals": 3,
+      "awayWins": 2,
+      "position": 9
+    },
+    {
+      "team": "Borussia Dortmund",
+      "points": 10,
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "goalDifference": 2,
+      "gf": 8,
+      "awayGoals": 3,
+      "awayWins": 1,
+      "position": 10
+    },
+    {
+      "team": "Aston Villa",
+      "points": 9,
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "goalDifference": 5,
+      "gf": 12,
+      "awayGoals": 3,
+      "awayWins": 1,
+      "position": 11
+    },
+    {
+      "team": "Inter",
+      "points": 9,
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "goalDifference": 4,
+      "gf": 10,
+      "awayGoals": 4,
+      "awayWins": 1,
+      "position": 12
+    },
+    {
+      "team": "Club Brugge",
+      "points": 9,
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "goalDifference": 1,
+      "gf": 11,
+      "awayGoals": 6,
+      "awayWins": 2,
+      "position": 13
+    },
+    {
+      "team": "Galatasaray",
+      "points": 9,
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "goalDifference": 0,
+      "gf": 9,
+      "awayGoals": 5,
+      "awayWins": 1,
+      "position": 14
+    },
+    {
+      "team": "Bayern Munich",
+      "points": 8,
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "goalDifference": 6,
+      "gf": 13,
+      "awayGoals": 6,
+      "awayWins": 1,
+      "position": 15
+    },
+    {
+      "team": "Fenerbahçe",
+      "points": 8,
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "goalDifference": -4,
+      "gf": 7,
+      "awayGoals": 1,
+      "awayWins": 1,
+      "position": 16
+    },
+    {
+      "team": "Stuttgart",
+      "points": 7,
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "goalDifference": 1,
+      "gf": 7,
+      "awayGoals": 3,
+      "awayWins": 1,
+      "position": 17
+    },
+    {
+      "team": "Atlético Madrid",
+      "points": 7,
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "goalDifference": 1,
+      "gf": 6,
+      "awayGoals": 2,
+      "awayWins": 0,
+      "position": 18
+    },
+    {
+      "team": "Manchester United",
+      "points": 7,
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "goalDifference": 0,
+      "gf": 10,
+      "awayGoals": 3,
+      "awayWins": 0,
+      "position": 19
+    },
+    {
+      "team": "Bodø/Glimt",
+      "points": 7,
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "goalDifference": -4,
+      "gf": 5,
+      "awayGoals": 3,
+      "awayWins": 0,
+      "position": 20
+    },
+    {
+      "team": "LASK",
+      "points": 6,
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "goalDifference": 0,
+      "gf": 10,
+      "awayGoals": 3,
+      "awayWins": 1,
+      "position": 21
+    },
+    {
+      "team": "Porto",
+      "points": 6,
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "goalDifference": 0,
+      "gf": 7,
+      "awayGoals": 3,
+      "awayWins": 1,
+      "position": 22
+    },
+    {
+      "team": "RB Leipzig",
+      "points": 6,
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "goalDifference": -4,
+      "gf": 8,
+      "awayGoals": 2,
+      "awayWins": 0,
+      "position": 23
+    },
+    {
+      "team": "Villarreal",
+      "points": 6,
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "goalDifference": -5,
+      "gf": 9,
+      "awayGoals": 6,
+      "awayWins": 1,
+      "position": 24
+    },
+    {
+      "team": "Roma",
+      "points": 5,
+      "played": 5,
+      "won": 1,
+      "drawn": 2,
+      "lost": 2,
+      "goalDifference": 2,
+      "gf": 12,
+      "awayGoals": 5,
+      "awayWins": 0,
+      "position": 25
+    },
+    {
+      "team": "Shakhtar Donetsk",
+      "points": 4,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "goalDifference": -1,
+      "gf": 4,
+      "awayGoals": 1,
+      "awayWins": 0,
+      "position": 26
+    },
+    {
+      "team": "Viking",
+      "points": 4,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "goalDifference": -3,
+      "gf": 9,
+      "awayGoals": 2,
+      "awayWins": 0,
+      "position": 27
+    },
+    {
+      "team": "Napoli",
+      "points": 4,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "goalDifference": -5,
+      "gf": 8,
+      "awayGoals": 4,
+      "awayWins": 0,
+      "position": 28
+    },
+    {
+      "team": "Lille",
+      "points": 4,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "goalDifference": -5,
+      "gf": 6,
+      "awayGoals": 0,
+      "awayWins": 0,
+      "position": 29
+    },
+    {
+      "team": "PSV Eindhoven",
+      "points": 4,
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "goalDifference": -5,
+      "gf": 4,
+      "awayGoals": 2,
+      "awayWins": 1,
+      "position": 30
+    },
+    {
+      "team": "AEK Athens",
+      "points": 3,
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "goalDifference": -7,
+      "gf": 5,
+      "awayGoals": 2,
+      "awayWins": 0,
+      "position": 31
+    },
+    {
+      "team": "Feyenoord",
+      "points": 3,
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "goalDifference": -8,
+      "gf": 4,
+      "awayGoals": 1,
+      "awayWins": 0,
+      "position": 32
+    },
+    {
+      "team": "Sabah",
+      "points": 3,
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "goalDifference": -9,
+      "gf": 5,
+      "awayGoals": 1,
+      "awayWins": 0,
+      "position": 33
+    },
+    {
+      "team": "Lens",
+      "points": 3,
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "goalDifference": -14,
+      "gf": 5,
+      "awayGoals": 4,
+      "awayWins": 1,
+      "position": 34
+    },
+    {
+      "team": "Slavia Prague",
+      "points": 1,
+      "played": 5,
+      "won": 0,
+      "drawn": 1,
+      "lost": 4,
+      "goalDifference": -5,
+      "gf": 5,
+      "awayGoals": 2,
+      "awayWins": 0,
+      "position": 35
+    },
+    {
+      "team": "Slovan Bratislava",
+      "points": 0,
+      "played": 5,
+      "won": 0,
+      "drawn": 0,
+      "lost": 5,
+      "goalDifference": -18,
+      "gf": 1,
+      "awayGoals": 1,
+      "awayWins": 0,
+      "position": 36
+    }
+  ],
+  "championsTableAsOf": "2026-11-25",
+  "dataStatus": {
+    "mode": "editorial",
+    "provider": null,
+    "footballUpdatedAt": null,
+    "playerStatsStatus": "unverified",
+    "newsStatus": "editorial"
+  }
+}

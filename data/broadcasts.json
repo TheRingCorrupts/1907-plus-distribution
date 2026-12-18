@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "revision": 4,
+  "matches": [
+    {
+      "date": "2026-12-05",
+      "home": "Monza",
+      "away": "Como",
+      "competition": "Serie A",
+      "source": "https://comofootball.com/match-preview-monza-como-1907/",
+      "listings": [
+        {
+          "countries": [
+            "IT"
+          ],
+          "services": [
+            "DAZN"
+          ]
+        },
+        {
+          "countries": [
+            "AL",
+            "BA",
+            "HR",
+            "ME",
+            "MK",
+            "RS",
+            "SI"
+          ],
+          "services": [
+            "Arena Sport"
+          ],
+          "region": "Balkans"
+        },
+        {
+          "countries": [
+            "US"
+          ],
+          "services": [
+            "CBS"
+          ]
+        },
+        {
+          "countries": [
+            "GB"
+          ],
+          "services": [
+            "DAZN"
+          ]
+        },
+        {
+          "countries": [
+            "AR",
+            "BO",
+            "BR",
+            "CL",
+            "CO",
+            "CR",
+            "DO",
+            "EC",
+            "GT",
+            "HN",
+            "MX",
+            "NI",
+            "PA",
+            "PE",
+            "PY",
+            "SV",
+            "UY",
+            "VE"
+          ],
+          "services": [
+            "ESPN",
+            "Disney+"
+          ],
+          "region": "Latin America"
+        },
+        {
+          "countries": [
+            "KR"
+          ],
+          "services": [
+            "SPOTV"
+          ]
+        },
+        {
+          "countries": [
+            "AE",
+            "BH",
+            "DZ",
+            "EG",
+            "IQ",
+            "JO",
+            "KW",
+            "LB",
+            "LY",
+            "MA",
+            "OM",
+            "QA",
+            "SA",
+            "TN",
+            "YE"
+          ],
+          "services": [
+            "STARZPLAY"
+          ],
+          "region": "MENA"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "home": "Real Betis",
+      "away": "Como",
+      "competition": "UEFA Champions League",
+      "source": "https://comofootball.com/match-preview-betis-como-1907/",
+      "listings": [
+        {
+          "countries": [
+            "IT"
+          ],
+          "services": [
+            "Sky Sport"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "home": "Como",
+      "away": "Bologna",
+      "competition": "Serie A",
+      "source": "https://comofootball.com/match-preview-como-1907-bologna-fc/",
+      "listings": [
+        {
+          "countries": [
+            "IT"
+          ],
+          "services": [
+            "Sky Sport",
+            "DAZN"
+          ]
+        },
+        {
+          "countries": [
+            "AL",
+            "BA",
+            "HR",
+            "ME",
+            "MK",
+            "RS",
+            "SI"
+          ],
+          "services": [
+            "Arena Sport"
+          ],
+          "region": "Balkans"
+        },
+        {
+          "countries": [
+            "US"
+          ],
+          "services": [
+            "CBS"
+          ]
+        },
+        {
+          "countries": [
+            "GB"
+          ],
+          "services": [
+            "DAZN"
+          ]
+        },
+        {
+          "countries": [
+            "AR",
+            "BO",
+            "BR",
+            "CL",
+            "CO",
+            "CR",
+            "DO",
+            "EC",
+            "GT",
+            "HN",
+            "MX",
+            "NI",
+            "PA",
+            "PE",
+            "PY",
+            "SV",
+            "UY",
+            "VE"
+          ],
+          "services": [
+            "ESPN",
+            "Disney+"
+          ],
+          "region": "Latin America"
+        },
+        {
+          "countries": [
+            "KR"
+          ],
+          "services": [
+            "SPOTV"
+          ]
+        },
+        {
+          "countries": [
+            "AE",
+            "BH",
+            "DZ",
+            "EG",
+            "IQ",
+            "JO",
+            "KW",
+            "LB",
+            "LY",
+            "MA",
+            "OM",
+            "QA",
+            "SA",
+            "TN",
+            "YE"
+          ],
+          "services": [
+            "STARZPLAY"
+          ],
+          "region": "MENA"
+        }
+      ]
+    }
+  ]
+}
