@@ -1,0 +1,34 @@
+{
+  "name": "1907 Plus",
+  "identifier": "com.theringcorrupts.live1907.source",
+  "apps": [
+    {
+      "name": "1907 Plus",
+      "bundleIdentifier": "com.theringcorrupts.live1907",
+      "developerName": "1907 Plus",
+      "subtitle": "Independent Como 1907 fan app",
+      "localizedDescription": "Browse delayed football data, fixtures, standings, publisher news feeds and the first-team squad. Not a real-time feed.",
+      "iconURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/AppIcon.png",
+      "tintColor": "0068E8",
+      "version": "0.7.2",
+      "buildVersion": "283",
+      "versionDate": "2026-12-17T19:20:23.844776+00:00",
+      "versionDescription": "# 0.7.2 — Classic refinement\n\n- Restore the TestFlight classic neutral match card with aligned home/time/away, date above, Como emphasized and a compact venue/action footer. Keep live, final, refresh and accessibility states.\n- Restore the original grouped outcome-tinted results with one home–away score; remove duplicate outcome text visually while preserving VoiceOver labels.\n- Restore the segmented league tracker, equal-width metrics and compact home spacing.\n- Option A navigation: solid blue active glyphs and labels, grey inactive outlines, no active background squares or underline accents.\n- Keep existing image-rights gates, article layouts, archive, match-centre and broadcast behavior. Add explicit retry for authorized editorial translations; do not expand publisher translation authorization.\n- SideStore candidate only; require successful unsigned builds and on-device review before any publication or TestFlight submission.",
+      "downloadURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/1907-Live.ipa",
+      "size": 1902028,
+      "versions": [
+        {
+          "version": "0.7.2",
+          "buildVersion": "283",
+          "date": "2026-12-17T19:20:23.844776+00:00",
+          "downloadURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/1907-Live.ipa",
+          "size": 1902028,
+          "minOSVersion": "17.0",
+          "localizedDescription": "# 0.7.2 — Classic refinement\n\n- Restore the TestFlight classic neutral match card with aligned home/time/away, date above, Como emphasized and a compact venue/action footer. Keep live, final, refresh and accessibility states.\n- Restore the original grouped outcome-tinted results with one home–away score; remove duplicate outcome text visually while preserving VoiceOver labels.\n- Restore the segmented league tracker, equal-width metrics and compact home spacing.\n- Option A navigation: solid blue active glyphs and labels, grey inactive outlines, no active background squares or underline accents.\n- Keep existing image-rights gates, article layouts, archive, match-centre and broadcast behavior. Add explicit retry for authorized editorial translations; do not expand publisher translation authorization.\n- SideStore candidate only; require successful unsigned builds and on-device review before any publication or TestFlight submission."
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "iconURL": "https://github.com/TheRingCorrupts/1907-plus-distribution/releases/download/v0.7.2-build-283/AppIcon.png"
+}
